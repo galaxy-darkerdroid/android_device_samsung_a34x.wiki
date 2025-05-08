@@ -1,0 +1,1 @@
+Welcome to Galaxy A34 5G TWRP Device Tree Wiki!
