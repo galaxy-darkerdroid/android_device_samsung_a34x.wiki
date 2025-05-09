@@ -53,5 +53,6 @@ __`sudo bash setup/install_android_sdk.sh`__
 ### 4. Take the OrangeFox build
 
 ***
-If there were no errors during compilation, the final recovery image would be present in out/target/product/a34x/OrangeFox-R11.3-Unofficial-a34x.img
+If there were no errors during compilation, the final recovery image would be present in `out/target/product/a34x/OrangeFox-R11.3-Unofficial-a34x.img`
 
+## From the OrangeFox Wiki (https://wiki.orangefox.tech/en/dev/building)
