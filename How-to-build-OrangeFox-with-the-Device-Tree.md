@@ -31,7 +31,7 @@ __`sudo bash setup/install_android_sdk.sh`__
 ***
 `cd ~/fox_12.1 `
 
-`git clone https://github.com/purpledroid-gsilovertr/android_device_samsung_a34x.git device/samsung/a34x`
+`git clone https://github.com/galaxy-darkerdroid/android_device_samsung_a34x.git device/samsung/a34x`
 
 ### 3. Build it
 
