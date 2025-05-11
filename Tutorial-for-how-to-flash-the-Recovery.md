@@ -1,4 +1,4 @@
-### ⚠️Warning:
+### ⚠️Warning
 
 ***
 * Your warranty is now void.
